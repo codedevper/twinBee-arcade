@@ -1,0 +1,6 @@
+{
+  "name": "TwinBee Arcade - Classic Co-op Cute 'Em Up",
+  "description": "Faithful arcade recreation of Konami's TwinBee featuring 2-player co-op, bell-juggling powerups, ground bombing, and arm repair ambulances.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
